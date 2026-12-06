@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <Spinner android:id="@+id/src" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" />
+        <Button android:id="@+id/swap" android:text="⇄" android:layout_width="56dp" android:layout_height="wrap_content" />
+        <Spinner android:id="@+id/dst" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" />
+    </LinearLayout>
+    <EditText android:id="@+id/input" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:minLines="5" android:gravity="top|start" android:hint="متن را اینجا بنویسید…" android:inputType="textMultiLine" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@+id/mic" android:text="🎤" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <Button android:id="@+id/cam" android:text="📷" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <Button android:id="@+id/gallery" android:text="🖼" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <Button android:id="@+id/clear" android:text="✕" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@+id/subLink" android:text="🎬 زیرنویس از لینک" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <Button android:id="@+id/subFile" android:text="🎬 زیرنویس از فایل" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <Button android:id="@+id/translate" android:text="ترجمه" android:textSize="18sp"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <ProgressBar android:id="@+id/progress" android:visibility="gone"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" />
+    <TextView android:id="@+id/status" android:visibility="gone" android:gravity="center"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <ImageView android:id="@+id/preview" android:visibility="gone" android:adjustViewBounds="true"
+        android:maxHeight="220dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <Button android:id="@+id/dub" android:text="▶️ پخش ویدیو با دوبله" android:textSize="18sp" android:visibility="gone"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/output" android:textIsSelectable="true" android:textSize="18sp" android:padding="8dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@+id/copy" android:text="کپی" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <Button android:id="@+id/speak" android:text="🔊" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <Button android:id="@+id/share" android:text="اشتراک" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <Button android:id="@+id/saveSrt" android:text="ذخیره SRT" android:visibility="gone" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>
+</ScrollView>
